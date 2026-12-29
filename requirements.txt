@@ -1,2 +1,5 @@
+fastapi==0.170.2
+pydantic==2.14.4
 python-dotenv==1.2.5
 requests==2.34.2
+uvicorn==0.58.0
