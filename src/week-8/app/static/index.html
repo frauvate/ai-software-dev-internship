@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Internship Task Assistant</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header>
+    <h1>Internship Task Assistant</h1>
+    <p id="summary"></p>
+  </header>
+
+  <main>
+    <section aria-labelledby="weeks-title">
+      <h2 id="weeks-title">Weeks</h2>
+      <div id="weeks" class="weeks"></div>
+    </section>
+
+    <section aria-labelledby="add-title">
+      <h2 id="add-title">New task</h2>
+      <form id="task-form">
+        <label class="wide">Title
+          <input name="title" maxlength="200" required>
+        </label>
+        <label>Week
+          <select name="week"></select>
+        </label>
+        <label>Type
+          <select name="type">
+            <option value="code">Code</option>
+            <option value="report">Report</option>
+          </select>
+        </label>
+        <label>AI model used
+          <select name="ai_model">
+            <option value="">None</option>
+            <option>claude-opus-5</option>
+            <option>claude-sonnet-5</option>
+            <option>gpt-5.6-sol</option>
+            <option>gpt-5.6-terra</option>
+            <option>gemini-3.6-flash</option>
+          </select>
+        </label>
+        <button class="primary">Add task</button>
+      </form>
+    </section>
+
+    <p id="message" role="status"></p>
+
+    <section aria-labelledby="tasks-title">
+      <h2 id="tasks-title">Tasks</h2>
+      <ul id="tasks"></ul>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
